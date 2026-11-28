@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T14:23:55.423912+00:00",
+  "generated_at": "2026-11-28T17:13:37.299490+00:00",
   "window_start": "2026-11-28",
   "window_end": "2026-12-05",
   "source": "Pickx via iptv-org/epg",
@@ -44,7 +44,7 @@
     },
     {
       "start": "2026-11-28T16:30:00+00:00",
-      "stop": "2026-11-28T18:48:00+00:00",
+      "stop": "2026-11-28T18:47:00+00:00",
       "channel": "TF1",
       "title": "Rugby - Le Championnat des Nations",
       "subtitle": "3è place - Angeleterre / Nouvelle-Zélande",
