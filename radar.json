@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-28T17:13:37.299490+00:00",
-  "window_start": "2026-11-28",
-  "window_end": "2026-12-05",
+  "generated_at": "2026-11-29T14:26:22.278670+00:00",
+  "window_start": "2026-11-29",
+  "window_end": "2026-12-06",
   "source": "Pickx via iptv-org/epg",
   "keywords_size": 23,
   "keywords": [
@@ -29,41 +29,8 @@
     "wallabies",
     "pumas"
   ],
-  "count": 10,
+  "count": 8,
   "programmes": [
-    {
-      "start": "2026-11-28T16:11:00+00:00",
-      "stop": "2026-11-28T16:30:00+00:00",
-      "channel": "TF1",
-      "title": "Rugby - Le Championnat des Nations",
-      "subtitle": "Le mag - Championnat des Nations",
-      "competition": "Rugby",
-      "matched_keyword": "rugby",
-      "description": "Autour de chaque match des Bleus, Isabelle Ithurburu présentera Le Mag en direct du stade, accompagnée de l'ancien international Christian Califano. Au programme : interviews exclusives, décryptages, analyses, réactions à chaud et reportages en coulisses.",
-      "category": "Rugby"
-    },
-    {
-      "start": "2026-11-28T16:30:00+00:00",
-      "stop": "2026-11-28T18:47:00+00:00",
-      "channel": "TF1",
-      "title": "Rugby - Le Championnat des Nations",
-      "subtitle": "3è place - Angeleterre / Nouvelle-Zélande",
-      "competition": "Rugby",
-      "matched_keyword": "rugby",
-      "description": "À Londres, l'Angleterre affronte la Nouvelle-Zélande pour la troisième place du Championnat des Nations, une compétition inédite réunissant les douze meilleures nations mondiales.",
-      "category": "Rugby"
-    },
-    {
-      "start": "2026-11-28T19:20:00+00:00",
-      "stop": "2026-11-28T19:25:00+00:00",
-      "channel": "France 3",
-      "title": "Rencontres à XV",
-      "subtitle": "",
-      "competition": "Rugby",
-      "matched_keyword": "rugby",
-      "description": "Rencontres à XV vous propose chaque samedi un reportage long format autour du rugby amateur ancré dans tous les territoires, suivi d'un portrait de joueurs actuels ou d'anciens joueurs.",
-      "category": "Rugby"
-    },
     {
       "start": "2026-11-29T12:54:00+00:00",
       "stop": "2026-11-29T15:10:00+00:00",
@@ -140,6 +107,17 @@
       "matched_keyword": "rugby",
       "description": "Rencontres à XV vous propose chaque samedi un reportage long format autour du rugby amateur ancré dans tous les territoires, suivi d'un portrait de joueurs actuels ou d'anciens joueurs.",
       "category": "Rugby"
+    },
+    {
+      "start": "2026-12-06T19:05:00+00:00",
+      "stop": "2026-12-06T20:10:00+00:00",
+      "channel": "France 3",
+      "title": "Stade 2",
+      "subtitle": "",
+      "competition": "Rugby",
+      "matched_keyword": "rugby",
+      "description": "Au menu : du football, du rugby, du tennis, du cyclisme, des sports mécaniques bien sûr mais pas seulement. Le magazine sportif s'intéresse à tous les sports et à tout ce qui concerne le sport.",
+      "category": "Magazine"
     }
   ]
 }
