@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T17:13:13.512434+00:00",
-  "window_start": "2026-11-29",
+  "generated_at": "2026-11-30T17:13:41.694554+00:00",
+  "window_start": "2026-12-03",
   "window_end": "2026-12-06",
   "source": "Pickx via iptv-org/epg",
   "keywords_size": 23,
@@ -29,63 +29,8 @@
     "wallabies",
     "pumas"
   ],
-  "count": 8,
+  "count": 3,
   "programmes": [
-    {
-      "start": "2026-11-29T12:54:00+00:00",
-      "stop": "2026-11-29T15:10:00+00:00",
-      "channel": "TF1",
-      "title": "Rugby - Le Championnat des Nations",
-      "subtitle": "Ecosse / Argentine",
-      "competition": "Rugby",
-      "matched_keyword": "rugby",
-      "description": "Pour le week-end final, direction le temple du rugby à Twickenhampour trois jours de confrontations entre le Nord et le Sud, pour designer la nation championne et l'hémisphère vainqueur.",
-      "category": "Rugby"
-    },
-    {
-      "start": "2026-11-29T15:10:00+00:00",
-      "stop": "2026-11-29T16:06:00+00:00",
-      "channel": "TF1",
-      "title": "Rugby - Le Championnat des Nations",
-      "subtitle": "L'année des bleus",
-      "competition": "Tournoi des 6 Nations",
-      "matched_keyword": "rugby",
-      "description": "Grâce à des images inside mais aussi des interviews exclusives de Fabien Galthié, Antoine Dupont ou encore Louis Bielle-Biarrey, ce documentaire inédit revient sur la victoire du XV de France dans le tournoi des 6 Nations et son parcours dans ce Championnat des Nations.",
-      "category": "Rugby"
-    },
-    {
-      "start": "2026-11-29T16:06:00+00:00",
-      "stop": "2026-11-29T16:30:00+00:00",
-      "channel": "TF1",
-      "title": "Rugby - Le Championnat des Nations",
-      "subtitle": "Le mag - Championnat des Nations",
-      "competition": "Rugby",
-      "matched_keyword": "rugby",
-      "description": "Autour de chaque match des Bleus, Isabelle Ithurburu présentera Le Mag en direct du stade, accompagnée de l'ancien international Christian Califano.",
-      "category": "Rugby"
-    },
-    {
-      "start": "2026-11-29T16:30:00+00:00",
-      "stop": "2026-11-29T18:45:00+00:00",
-      "channel": "TF1",
-      "title": "Rugby - Le Championnat des Nations",
-      "subtitle": "Finale - Afrique du Sud / France",
-      "competition": "Rugby",
-      "matched_keyword": "rugby",
-      "description": "Les Bleus affrontent l'Afrique du Sud en grande finale pour le titre et tenteront de confirmer leur place au sommet du rugby mondial.",
-      "category": "Rugby"
-    },
-    {
-      "start": "2026-11-29T19:05:00+00:00",
-      "stop": "2026-11-29T20:10:00+00:00",
-      "channel": "France 3",
-      "title": "Stade 2",
-      "subtitle": "",
-      "competition": "Rugby",
-      "matched_keyword": "rugby",
-      "description": "Au menu : du football, du rugby, du tennis, du cyclisme, des sports mécaniques bien sûr mais pas seulement. Le magazine sportif s'intéresse à tous les sports et à tout ce qui concerne le sport.",
-      "category": "Magazine"
-    },
     {
       "start": "2026-12-03T18:16:00+00:00",
       "stop": "2026-12-03T18:27:00+00:00",
