@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T10:43:57.268306+00:00",
-  "window_start": "2026-12-03",
+  "generated_at": "2026-12-04T06:11:51.382358+00:00",
+  "window_start": "2026-12-04",
   "window_end": "2026-12-06",
   "source": "Pickx via iptv-org/epg",
   "keywords_size": 23,
@@ -29,19 +29,8 @@
     "wallabies",
     "pumas"
   ],
-  "count": 4,
+  "count": 3,
   "programmes": [
-    {
-      "start": "2026-12-03T18:14:00+00:00",
-      "stop": "2026-12-03T18:25:00+00:00",
-      "channel": "France 4",
-      "title": "Bluey",
-      "subtitle": "L'oiseau-bâton",
-      "competition": "Rugby",
-      "matched_keyword": "rugby",
-      "description": "Lucky, Chucky et leur père sont venus chez les Bouviers pour regarder la finale de rugby.",
-      "category": "Cartoon"
-    },
     {
       "start": "2026-12-04T14:45:00+00:00",
       "stop": "2026-12-04T15:45:00+00:00",
