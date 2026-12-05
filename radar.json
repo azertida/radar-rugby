@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-04T17:28:37.639473+00:00",
-  "window_start": "2026-12-04",
-  "window_end": "2026-12-06",
+  "generated_at": "2026-12-05T14:34:46.184199+00:00",
+  "window_start": "2026-12-05",
+  "window_end": "2026-12-12",
   "source": "Pickx via iptv-org/epg",
   "keywords_size": 23,
   "keywords": [
@@ -29,19 +29,8 @@
     "wallabies",
     "pumas"
   ],
-  "count": 3,
+  "count": 5,
   "programmes": [
-    {
-      "start": "2026-12-04T14:45:00+00:00",
-      "stop": "2026-12-04T15:45:00+00:00",
-      "channel": "BBC One",
-      "title": "Escape to the Country",
-      "subtitle": "Dorset",
-      "competition": "Rugby",
-      "matched_keyword": "rugby",
-      "description": "In true Escape to the Country style, today's couple (both former international rugby players) want to leave London in search of a rural idyll in Dorset.",
-      "category": "RealEstate"
-    },
     {
       "start": "2026-12-05T19:20:00+00:00",
       "stop": "2026-12-05T19:25:00+00:00",
@@ -63,6 +52,39 @@
       "matched_keyword": "rugby",
       "description": "Au menu : du football, du rugby, du tennis, du cyclisme, des sports mécaniques bien sûr mais pas seulement. Le magazine sportif s'intéresse à tous les sports et à tout ce qui concerne le sport.",
       "category": "Magazine"
+    },
+    {
+      "start": "2026-12-12T09:37:00+00:00",
+      "stop": "2026-12-12T09:43:00+00:00",
+      "channel": "France 4",
+      "title": "Bluey",
+      "subtitle": "L'oiseau-bâton",
+      "competition": "Rugby",
+      "matched_keyword": "rugby",
+      "description": "Lucky, Chucky et leur père sont venus chez les Bouviers pour regarder la finale de rugby.",
+      "category": "Cartoon"
+    },
+    {
+      "start": "2026-12-12T15:05:00+00:00",
+      "stop": "2026-12-12T17:05:00+00:00",
+      "channel": "France 2",
+      "title": "Rugby à XV : Champions Cup",
+      "subtitle": "2e journée. Groupe 4 : Montpellier / Blue Bulls",
+      "competition": "Champions Cup",
+      "matched_keyword": "rugby",
+      "description": "Le MHR reçoit les Bulls sud-africains, au Septeo Stadium de Montpellier, dans le cadre de la 2e journée de la phase de groupes. De retour en Champions Cup après son sacre en Challenge Cup la saison précédente, le MHR s'est imposé à l'extérieur face à Bath (14-32), lors de la 1re journée. De leur côté, les Sud-Africains ont frappé fort d'entrée à domicile en dominant largement le Stade Français (56-20).",
+      "category": "Rugby"
+    },
+    {
+      "start": "2026-12-12T19:20:00+00:00",
+      "stop": "2026-12-12T19:25:00+00:00",
+      "channel": "France 3",
+      "title": "Rencontres à XV",
+      "subtitle": "",
+      "competition": "Rugby",
+      "matched_keyword": "rugby",
+      "description": "Rencontres à XV vous propose chaque samedi un reportage long format autour du rugby amateur ancré dans tous les territoires, suivi d'un portrait de joueurs actuels ou d'anciens joueurs.",
+      "category": "Rugby"
     }
   ]
 }
