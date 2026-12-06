@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-05T17:32:37.973153+00:00",
-  "window_start": "2026-12-05",
-  "window_end": "2026-12-12",
+  "generated_at": "2026-12-06T14:34:47.141554+00:00",
+  "window_start": "2026-12-06",
+  "window_end": "2026-12-13",
   "source": "Pickx via iptv-org/epg",
   "keywords_size": 23,
   "keywords": [
@@ -29,19 +29,8 @@
     "wallabies",
     "pumas"
   ],
-  "count": 5,
+  "count": 7,
   "programmes": [
-    {
-      "start": "2026-12-05T19:20:00+00:00",
-      "stop": "2026-12-05T19:25:00+00:00",
-      "channel": "France 3",
-      "title": "Rencontres à XV",
-      "subtitle": "",
-      "competition": "Rugby",
-      "matched_keyword": "rugby",
-      "description": "Rencontres à XV vous propose chaque samedi un reportage long format autour du rugby amateur ancré dans tous les territoires, suivi d'un portrait de joueurs actuels ou d'anciens joueurs.",
-      "category": "Rugby"
-    },
     {
       "start": "2026-12-06T19:05:00+00:00",
       "stop": "2026-12-06T20:10:00+00:00",
@@ -85,6 +74,39 @@
       "matched_keyword": "rugby",
       "description": "Rencontres à XV vous propose chaque samedi un reportage long format autour du rugby amateur ancré dans tous les territoires, suivi d'un portrait de joueurs actuels ou d'anciens joueurs.",
       "category": "Rugby"
+    },
+    {
+      "start": "2026-12-13T12:35:00+00:00",
+      "stop": "2026-12-13T15:05:00+00:00",
+      "channel": "France 3",
+      "title": "Rugby : Challenge Cup",
+      "subtitle": "2e journée. Groupe 3 : Vannes / Edimbourg",
+      "competition": "Challenge Cup",
+      "matched_keyword": "rugby",
+      "description": "Le RC Vannes reçoit Edimbourg au Stade de la Rabine, pour le compte de la 2e journée de la poule 3 de la Challenge Cup. Lors de l'ouverture de la compétition, en octobre dernier, Vannes s'est lourdement incliné sur la pelouse des Harlequins (57-19), tandis qu'Edimbourg a chuté face au RC Toulon (17-27). Pour le RC Vannes, s'imposer devant son public est indispensable pour effacer le revers subi à Londres et demeurer au contact du haut de tableau, avant la réception du Black Lion géorgien, en janvier prochain.",
+      "category": "Rugby"
+    },
+    {
+      "start": "2026-12-13T15:05:00+00:00",
+      "stop": "2026-12-13T17:10:00+00:00",
+      "channel": "France 2",
+      "title": "Rugby à XV : Champions Cup",
+      "subtitle": "2e journée. Groupe 3 : Bordeaux-Bègles / Stormers",
+      "competition": "Champions Cup",
+      "matched_keyword": "rugby",
+      "description": "L'Union Bordeaux-Bègles reçoit les Sud-Africains des DHL Stormers, au Stade Chaban-Delmas, pour le compte de la 2e journée de la phase de poules de la Champions Cup. Double tenante du titre, l'UBB défend son trophée dans une Poule 3 très relevée. Lors de la 1re journée en octobre, Bordeaux-Bègles a concédé un match nul spectaculaire à l'extérieur face à Gloucester (36-36). De leur côté, les Stormers ont frappé fort d'entrée en écrasant Bristol à domicile (49-12), prenant ainsi la tête du groupe.",
+      "category": "Rugby"
+    },
+    {
+      "start": "2026-12-13T19:05:00+00:00",
+      "stop": "2026-12-13T20:10:00+00:00",
+      "channel": "France 3",
+      "title": "Stade 2",
+      "subtitle": "",
+      "competition": "Rugby",
+      "matched_keyword": "rugby",
+      "description": "Au menu : du football, du rugby, du tennis, du cyclisme, des sports mécaniques bien sûr mais pas seulement. Le magazine sportif s'intéresse à tous les sports et à tout ce qui concerne le sport.",
+      "category": "Magazine"
     }
   ]
 }
