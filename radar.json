@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-06T17:30:34.562358+00:00",
-  "window_start": "2026-12-06",
-  "window_end": "2026-12-13",
+  "generated_at": "2026-12-07T17:20:58.214208+00:00",
+  "window_start": "2026-12-12",
+  "window_end": "2026-12-14",
   "source": "Pickx via iptv-org/epg",
   "keywords_size": 23,
   "keywords": [
@@ -31,17 +31,6 @@
   ],
   "count": 7,
   "programmes": [
-    {
-      "start": "2026-12-06T19:05:00+00:00",
-      "stop": "2026-12-06T20:10:00+00:00",
-      "channel": "France 3",
-      "title": "Stade 2",
-      "subtitle": "",
-      "competition": "Rugby",
-      "matched_keyword": "rugby",
-      "description": "Au menu : du football, du rugby, du tennis, du cyclisme, des sports mécaniques bien sûr mais pas seulement. Le magazine sportif s'intéresse à tous les sports et à tout ce qui concerne le sport.",
-      "category": "Magazine"
-    },
     {
       "start": "2026-12-12T09:37:00+00:00",
       "stop": "2026-12-12T09:43:00+00:00",
@@ -107,6 +96,17 @@
       "matched_keyword": "rugby",
       "description": "Au menu : du football, du rugby, du tennis, du cyclisme, des sports mécaniques bien sûr mais pas seulement. Le magazine sportif s'intéresse à tous les sports et à tout ce qui concerne le sport.",
       "category": "Magazine"
+    },
+    {
+      "start": "2026-12-14T18:10:00+00:00",
+      "stop": "2026-12-14T19:00:00+00:00",
+      "channel": "VRT Canvas",
+      "title": "Michael Palin in Venezuela",
+      "subtitle": "Aflevering 2",
+      "competition": "Rugby",
+      "matched_keyword": "rugby",
+      "description": "In het tweede deel van zijn reis door Venezuela ontdekt Michael zowel de verbluffende schoonheid als de donkere realiteit van het land. Van het paradijselijke koraaleiland Los Roques tot een gevangenis waar moordenaars rugby spelen als weg naar een nieuw leven - Venezuela laat zich van zijn meest onverwachte kanten zien.",
+      "category": "Culture"
     }
   ]
 }
