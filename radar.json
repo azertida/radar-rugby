@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-08T20:57:39.199238+00:00",
+  "generated_at": "2026-12-09T19:11:37.065852+00:00",
   "window_start": "2026-12-12",
-  "window_end": "2026-12-15",
+  "window_end": "2026-12-16",
   "source": "Pickx via iptv-org/epg",
   "keywords_size": 23,
   "keywords": [
@@ -29,7 +29,7 @@
     "wallabies",
     "pumas"
   ],
-  "count": 8,
+  "count": 9,
   "programmes": [
     {
       "start": "2026-12-12T09:37:00+00:00",
@@ -118,6 +118,17 @@
       "matched_keyword": "rugby",
       "description": "Marianne demande à Pastor de laisser traîner ses oreilles pour tenter de glaner des informations au sujet de Franco, dont l'attitude éveille ses soupçons. Par ailleurs, ils enquêtent sur le décès de Jennifer Duval, 24 ans, une joueuse de rugby professionnelle, vedette de l'équipe des Gazelles de Provence...",
       "category": "Crime"
+    },
+    {
+      "start": "2026-12-16T06:20:00+00:00",
+      "stop": "2026-12-16T06:29:00+00:00",
+      "channel": "France 5",
+      "title": "Bluey",
+      "subtitle": "L'oiseau-bâton",
+      "competition": "Rugby",
+      "matched_keyword": "rugby",
+      "description": "Lucky, Chucky et leur père sont venus chez les Bouviers pour regarder la finale de rugby.",
+      "category": "Cartoon"
     }
   ]
 }
