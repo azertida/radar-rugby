@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T21:06:00.126549+00:00",
-  "window_start": "2026-12-10",
+  "generated_at": "2026-12-11T02:03:36.299124+00:00",
+  "window_start": "2026-12-12",
   "window_end": "2026-12-16",
   "source": "Pickx via iptv-org/epg",
   "keywords_size": 23,
@@ -29,19 +29,8 @@
     "wallabies",
     "pumas"
   ],
-  "count": 10,
+  "count": 9,
   "programmes": [
-    {
-      "start": "2026-12-10T17:15:00+00:00",
-      "stop": "2026-12-10T19:39:00+00:00",
-      "channel": "Tipik",
-      "title": "UEFA Europa League 2026/27",
-      "subtitle": "RSC Anderlecht - TSG 1899 Hoffenheim",
-      "competition": "Champions Cup",
-      "matched_keyword": "coupe d'europe",
-      "description": "Sixième journée. Grâce à leur série de 3 victoires consécutives en Coupe d'Europe, les Mauves sont aux portes du top 8 à l'heure d'accueillir Hoffenheim pour une rencontre qui pourrait s'avérer décisive pour la suite de leur parcours européen. Commentaires de Vincent Langendries et Philippe Albert.",
-      "category": "Football"
-    },
     {
       "start": "2026-12-12T09:35:00+00:00",
       "stop": "2026-12-12T09:46:00+00:00",
