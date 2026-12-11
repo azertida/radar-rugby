@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T02:03:36.299124+00:00",
+  "generated_at": "2026-12-11T22:12:12.603347+00:00",
   "window_start": "2026-12-12",
   "window_end": "2026-12-16",
   "source": "Pickx via iptv-org/epg",
@@ -121,7 +121,7 @@
     },
     {
       "start": "2026-12-16T06:20:00+00:00",
-      "stop": "2026-12-16T06:29:00+00:00",
+      "stop": "2026-12-16T06:24:00+00:00",
       "channel": "France 5",
       "title": "Bluey",
       "subtitle": "L'oiseau-bâton",
