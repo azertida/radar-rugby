@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-12T01:57:04.847970+00:00",
+  "generated_at": "2026-12-12T20:55:33.727066+00:00",
   "window_start": "2026-12-12",
-  "window_end": "2026-12-16",
+  "window_end": "2026-12-19",
   "source": "Pickx via iptv-org/epg",
   "keywords_size": 23,
   "keywords": [
@@ -29,7 +29,7 @@
     "wallabies",
     "pumas"
   ],
-  "count": 9,
+  "count": 11,
   "programmes": [
     {
       "start": "2026-12-12T09:35:00+00:00",
@@ -129,6 +129,28 @@
       "matched_keyword": "rugby",
       "description": "Lucky, Chucky et leur père sont venus chez les Bouviers pour regarder la finale de rugby.",
       "category": "Cartoon"
+    },
+    {
+      "start": "2026-12-19T10:00:00+00:00",
+      "stop": "2026-12-19T10:30:00+00:00",
+      "channel": "TV5 Monde",
+      "title": "Le Match Dans Le Match",
+      "subtitle": "Ioan Tolosano, Dorian Danthez",
+      "competition": "Rugby",
+      "matched_keyword": "rugby",
+      "description": "Invités : Ioan Tolosano, Dorian Danthez, capitaine et vice-capitaine de l'équipe monégasque de rugby à 7 Une équipe monégasque de rugby à 7, soudée depuis l'enfance, incarne aujourd'hui l'essor du rugby dans la Principauté. Ioan Tolosano, capitaine, et Dorian Danthez, vice-capitaine, racontent leur parcours débuté à l'adolescence.",
+      "category": "Magazine"
+    },
+    {
+      "start": "2026-12-19T19:20:00+00:00",
+      "stop": "2026-12-19T19:25:00+00:00",
+      "channel": "France 3",
+      "title": "Rencontres à XV",
+      "subtitle": "",
+      "competition": "Rugby",
+      "matched_keyword": "rugby",
+      "description": "Rencontres à XV vous propose chaque samedi un reportage long format autour du rugby amateur ancré dans tous les territoires, suivi d'un portrait de joueurs actuels ou d'anciens joueurs.",
+      "category": "Rugby"
     }
   ]
 }
