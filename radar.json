@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-13T00:39:15.185948+00:00",
+  "generated_at": "2026-12-13T20:08:01.363299+00:00",
   "window_start": "2026-12-13",
-  "window_end": "2026-12-19",
+  "window_end": "2026-12-20",
   "source": "Pickx via iptv-org/epg",
   "keywords_size": 23,
   "keywords": [
@@ -29,7 +29,7 @@
     "wallabies",
     "pumas"
   ],
-  "count": 8,
+  "count": 9,
   "programmes": [
     {
       "start": "2026-12-13T12:35:00+00:00",
@@ -39,7 +39,7 @@
       "subtitle": "2e journée. Groupe 3 : Vannes / Edimbourg",
       "competition": "Challenge Cup",
       "matched_keyword": "rugby",
-      "description": "Le RC Vannes reçoit Edimbourg au Stade de la Rabine, pour le compte de la 2e journée de la poule 3 de la Challenge Cup. Lors de l'ouverture de la compétition, en octobre dernier, Vannes s'est lourdement incliné sur la pelouse des Harlequins (57-19), tandis qu'Edimbourg a chuté face au RC Toulon (17-27). Pour le RC Vannes, s'imposer devant son public est indispensable pour effacer le revers subi à Londres et demeurer au contact du haut de tableau, avant la réception du Black Lion géorgien, en janvier prochain.",
+      "description": "Le RC Vannes reçoit Edimbourg au Stade de la Rabine, pour le compte de la 2e journée de la poule 3 de la Challenge Cup. Lors de l'ouverture de la compétition, en octobre dernier.",
       "category": "Rugby"
     },
     {
@@ -118,6 +118,17 @@
       "matched_keyword": "rugby",
       "description": "Rencontres à XV vous propose chaque samedi un reportage long format autour du rugby amateur ancré dans tous les territoires, suivi d'un portrait de joueurs actuels ou d'anciens joueurs.",
       "category": "Rugby"
+    },
+    {
+      "start": "2026-12-20T19:05:00+00:00",
+      "stop": "2026-12-20T20:10:00+00:00",
+      "channel": "France 3",
+      "title": "Stade 2",
+      "subtitle": "",
+      "competition": "Rugby",
+      "matched_keyword": "rugby",
+      "description": "Au menu : du football, du rugby, du tennis, du cyclisme, des sports mécaniques bien sûr mais pas seulement. Le magazine sportif s'intéresse à tous les sports et à tout ce qui concerne le sport.",
+      "category": "Magazine"
     }
   ]
 }
