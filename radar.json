@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-14T00:13:12.570039+00:00",
+  "generated_at": "2026-12-14T23:01:54.001132+00:00",
   "window_start": "2026-12-14",
-  "window_end": "2026-12-20",
+  "window_end": "2026-12-21",
   "source": "Pickx via iptv-org/epg",
   "keywords_size": 23,
   "keywords": [
@@ -29,7 +29,7 @@
     "wallabies",
     "pumas"
   ],
-  "count": 6,
+  "count": 7,
   "programmes": [
     {
       "start": "2026-12-14T18:10:00+00:00",
@@ -95,6 +95,17 @@
       "competition": "Rugby",
       "matched_keyword": "rugby",
       "description": "Au menu : du football, du rugby, du tennis, du cyclisme, des sports mécaniques bien sûr mais pas seulement. Le magazine sportif s'intéresse à tous les sports et à tout ce qui concerne le sport.",
+      "category": "Magazine"
+    },
+    {
+      "start": "2026-12-21T05:00:00+00:00",
+      "stop": "2026-12-21T05:30:00+00:00",
+      "channel": "TV5 Monde",
+      "title": "Le Match Dans Le Match",
+      "subtitle": "Ioan Tolosano, Dorian Danthez",
+      "competition": "Rugby",
+      "matched_keyword": "rugby",
+      "description": "Invités : Ioan Tolosano, Dorian Danthez, capitaine et vice-capitaine de l'équipe monégasque de rugby à 7 Une équipe monégasque de rugby à 7, soudée depuis l'enfance, incarne aujourd'hui l'essor du rugby dans la Principauté. Ioan Tolosano, capitaine, et Dorian Danthez, vice-capitaine, racontent leur parcours débuté à l'adolescence.",
       "category": "Magazine"
     }
   ]
