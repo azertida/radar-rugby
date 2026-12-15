@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-14T23:01:54.001132+00:00",
-  "window_start": "2026-12-14",
-  "window_end": "2026-12-21",
+  "generated_at": "2026-12-15T05:44:53.021930+00:00",
+  "window_start": "2026-12-15",
+  "window_end": "2026-12-22",
   "source": "Pickx via iptv-org/epg",
   "keywords_size": 23,
   "keywords": [
@@ -32,17 +32,6 @@
   "count": 7,
   "programmes": [
     {
-      "start": "2026-12-14T18:10:00+00:00",
-      "stop": "2026-12-14T19:00:00+00:00",
-      "channel": "VRT Canvas",
-      "title": "Michael Palin in Venezuela",
-      "subtitle": "Aflevering 2",
-      "competition": "Rugby",
-      "matched_keyword": "rugby",
-      "description": "In het tweede deel van zijn reis door Venezuela ontdekt Michael zowel de verbluffende schoonheid als de donkere realiteit van het land. Van het paradijselijke koraaleiland Los Roques tot een gevangenis waar moordenaars rugby spelen als weg naar een nieuw leven - Venezuela laat zich van zijn meest onverwachte kanten zien.",
-      "category": "Culture"
-    },
-    {
       "start": "2026-12-15T01:45:00+00:00",
       "stop": "2026-12-15T02:35:00+00:00",
       "channel": "France 2",
@@ -72,7 +61,7 @@
       "subtitle": "Ioan Tolosano, Dorian Danthez",
       "competition": "Rugby",
       "matched_keyword": "rugby",
-      "description": "Invités : Ioan Tolosano, Dorian Danthez, capitaine et vice-capitaine de l'équipe monégasque de rugby à 7 Une équipe monégasque de rugby à 7, soudée depuis l'enfance, incarne aujourd'hui l'essor du rugby dans la Principauté. Ioan Tolosano, capitaine, et Dorian Danthez, vice-capitaine, racontent leur parcours débuté à l'adolescence.",
+      "description": "Invités : Ioan Tolosano, Dorian Danthez, capitaine et vice-capitaine de l'équipe monégasque de rugby à 7 Une équipe monégasque de rugby à 7, soudée depuis l'enfance.",
       "category": "Magazine"
     },
     {
@@ -105,8 +94,19 @@
       "subtitle": "Ioan Tolosano, Dorian Danthez",
       "competition": "Rugby",
       "matched_keyword": "rugby",
-      "description": "Invités : Ioan Tolosano, Dorian Danthez, capitaine et vice-capitaine de l'équipe monégasque de rugby à 7 Une équipe monégasque de rugby à 7, soudée depuis l'enfance, incarne aujourd'hui l'essor du rugby dans la Principauté. Ioan Tolosano, capitaine, et Dorian Danthez, vice-capitaine, racontent leur parcours débuté à l'adolescence.",
+      "description": "Invités : Ioan Tolosano, Dorian Danthez, capitaine et vice-capitaine de l'équipe monégasque de rugby à 7 Une équipe monégasque de rugby à 7, soudée depuis l'enfance.",
       "category": "Magazine"
+    },
+    {
+      "start": "2026-12-22T19:30:00+00:00",
+      "stop": "2026-12-22T20:00:00+00:00",
+      "channel": "BBC Two",
+      "title": "Celebrity Mastermind",
+      "subtitle": "Episode 2",
+      "competition": "Rugby",
+      "matched_keyword": "rugby",
+      "description": "The Traitors winner Rachel Duffy, rugby star Abbie Ward, presenter Shabaz Ali and actor Alex Macqueen face the black chair.",
+      "category": "Game Show"
     }
   ]
 }
