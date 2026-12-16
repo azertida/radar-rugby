@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T05:44:53.021930+00:00",
-  "window_start": "2026-12-15",
+  "generated_at": "2026-12-16T01:25:17.109988+00:00",
+  "window_start": "2026-12-16",
   "window_end": "2026-12-22",
   "source": "Pickx via iptv-org/epg",
   "keywords_size": 23,
@@ -29,22 +29,11 @@
     "wallabies",
     "pumas"
   ],
-  "count": 7,
+  "count": 6,
   "programmes": [
     {
-      "start": "2026-12-15T01:45:00+00:00",
-      "stop": "2026-12-15T02:35:00+00:00",
-      "channel": "France 2",
-      "title": "Marianne",
-      "subtitle": "Les filles de l'ovalie",
-      "competition": "Rugby",
-      "matched_keyword": "rugby",
-      "description": "Marianne demande à Pastor de laisser traîner ses oreilles pour tenter de glaner des informations au sujet de Franco, dont l'attitude éveille ses soupçons. Par ailleurs, ils enquêtent sur le décès de Jennifer Duval, 24 ans, une joueuse de rugby professionnelle, vedette de l'équipe des Gazelles de Provence...",
-      "category": "Crime"
-    },
-    {
       "start": "2026-12-16T06:20:00+00:00",
-      "stop": "2026-12-16T06:24:00+00:00",
+      "stop": "2026-12-16T06:28:00+00:00",
       "channel": "France 5",
       "title": "Bluey",
       "subtitle": "L'oiseau-bâton",
