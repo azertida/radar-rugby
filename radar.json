@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T15:26:41.089618+00:00",
+  "generated_at": "2026-12-19T10:54:33.828635+00:00",
   "window_start": "2026-12-19",
-  "window_end": "2026-12-23",
+  "window_end": "2026-12-26",
   "source": "Pickx via iptv-org/epg",
   "keywords_size": 23,
   "keywords": [
@@ -29,7 +29,7 @@
     "wallabies",
     "pumas"
   ],
-  "count": 6,
+  "count": 7,
   "programmes": [
     {
       "start": "2026-12-19T10:00:00+00:00",
@@ -95,6 +95,17 @@
       "competition": "Rugby",
       "matched_keyword": "rugby",
       "description": "Marcel, une tortue vient voir les As : il est sur le point de se marier, mais lors de la fête qui a eu lieu avant son mariage il a rencontré une bande de Mandrills, des joueurs de rugby, qui l'ont utilisé comme «ballon», du coup il est maintenant très loin de sa future femme et risque de rater son mariage...",
+      "category": "Cartoon"
+    },
+    {
+      "start": "2026-12-26T09:15:00+00:00",
+      "stop": "2026-12-26T09:26:00+00:00",
+      "channel": "France 4",
+      "title": "Bluey",
+      "subtitle": "L'oiseau-bâton",
+      "competition": "Rugby",
+      "matched_keyword": "rugby",
+      "description": "Lucky, Chucky et leur père sont venus chez les Bouviers pour regarder la finale de rugby.",
       "category": "Cartoon"
     }
   ]
