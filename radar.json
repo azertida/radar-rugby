@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T14:45:32.444716+00:00",
-  "window_start": "2026-12-19",
-  "window_end": "2026-12-26",
+  "generated_at": "2026-12-20T10:58:48.232449+00:00",
+  "window_start": "2026-12-20",
+  "window_end": "2026-12-27",
   "source": "Pickx via iptv-org/epg",
   "keywords_size": 23,
   "keywords": [
@@ -29,30 +29,8 @@
     "wallabies",
     "pumas"
   ],
-  "count": 7,
+  "count": 6,
   "programmes": [
-    {
-      "start": "2026-12-19T10:00:00+00:00",
-      "stop": "2026-12-19T10:30:00+00:00",
-      "channel": "TV5 Monde",
-      "title": "Le Match Dans Le Match",
-      "subtitle": "Ioan Tolosano, Dorian Danthez",
-      "competition": "Rugby",
-      "matched_keyword": "rugby",
-      "description": "Invités : Ioan Tolosano, Dorian Danthez, capitaine et vice-capitaine de l'équipe monégasque de rugby à 7 Une équipe monégasque de rugby à 7, soudée depuis l'enfance.",
-      "category": "Magazine"
-    },
-    {
-      "start": "2026-12-19T19:20:00+00:00",
-      "stop": "2026-12-19T19:25:00+00:00",
-      "channel": "France 3",
-      "title": "Rencontres à XV",
-      "subtitle": "",
-      "competition": "Rugby",
-      "matched_keyword": "rugby",
-      "description": "Rencontres à XV vous propose chaque samedi un reportage long format autour du rugby amateur ancré dans tous les territoires, suivi d'un portrait de joueurs actuels ou d'anciens joueurs.",
-      "category": "Rugby"
-    },
     {
       "start": "2026-12-20T19:05:00+00:00",
       "stop": "2026-12-20T20:10:00+00:00",
@@ -107,6 +85,17 @@
       "matched_keyword": "rugby",
       "description": "Lucky, Chucky et leur père sont venus chez les Bouviers pour regarder la finale de rugby.",
       "category": "Cartoon"
+    },
+    {
+      "start": "2026-12-27T19:05:00+00:00",
+      "stop": "2026-12-27T20:10:00+00:00",
+      "channel": "France 3",
+      "title": "Stade 2",
+      "subtitle": "",
+      "competition": "Rugby",
+      "matched_keyword": "rugby",
+      "description": "Au menu : du football, du rugby, du tennis, du cyclisme, des sports mécaniques bien sûr mais pas seulement. Le magazine sportif s'intéresse à tous les sports et à tout ce qui concerne le sport.",
+      "category": "Magazine"
     }
   ]
 }
