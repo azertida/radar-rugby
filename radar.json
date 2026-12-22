@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T18:16:48.564427+00:00",
-  "window_start": "2026-12-21",
-  "window_end": "2026-12-27",
+  "generated_at": "2026-12-22T12:52:13.022617+00:00",
+  "window_start": "2026-12-22",
+  "window_end": "2026-12-29",
   "source": "Pickx via iptv-org/epg",
   "keywords_size": 23,
   "keywords": [
@@ -29,19 +29,8 @@
     "wallabies",
     "pumas"
   ],
-  "count": 5,
+  "count": 6,
   "programmes": [
-    {
-      "start": "2026-12-21T05:00:00+00:00",
-      "stop": "2026-12-21T05:30:00+00:00",
-      "channel": "TV5 Monde",
-      "title": "Le Match Dans Le Match",
-      "subtitle": "Ioan Tolosano, Dorian Danthez",
-      "competition": "Rugby",
-      "matched_keyword": "rugby",
-      "description": "Invités : Ioan Tolosano, Dorian Danthez, capitaine et vice-capitaine de l'équipe monégasque de rugby à 7 Une équipe monégasque de rugby à 7, soudée depuis l'enfance.",
-      "category": "Magazine"
-    },
     {
       "start": "2026-12-22T19:30:00+00:00",
       "stop": "2026-12-22T20:00:00+00:00",
@@ -85,6 +74,28 @@
       "matched_keyword": "rugby",
       "description": "Au menu : du football, du rugby, du tennis, du cyclisme, des sports mécaniques bien sûr mais pas seulement. Le magazine sportif s'intéresse à tous les sports et à tout ce qui concerne le sport.",
       "category": "Magazine"
+    },
+    {
+      "start": "2026-12-29T09:26:00+00:00",
+      "stop": "2026-12-29T09:37:00+00:00",
+      "channel": "France 4",
+      "title": "Bluey",
+      "subtitle": "L'oiseau-bâton",
+      "competition": "Rugby",
+      "matched_keyword": "rugby",
+      "description": "Lucky, Chucky et leur père sont venus chez les Bouviers pour regarder la finale de rugby.",
+      "category": "Cartoon"
+    },
+    {
+      "start": "2026-12-29T14:40:00+00:00",
+      "stop": "2026-12-29T16:25:00+00:00",
+      "channel": "France 5",
+      "title": "Rendez-vous en terre inconnue",
+      "subtitle": "Frédéric Michalak chez les Lolo noirs",
+      "competition": "Coupe du monde",
+      "matched_keyword": "rugby",
+      "description": "\"C'est plus dur d'être Lolo noir que de faire une coupe du monde de rugby\". Pour Frédéric Michalak, ce séjour dans cette petite communauté vivant dans les montagnes de Cao Bang, au nord-est du Vietnam, est loin d'être une promenade de santé. Durant deux semaines, le célèbre rugbyman et l'animateur partagent la vie de Phuong, Tuyen et leurs familles. Au programme : coupe de bambous, travail dans les rizières, sortie au marché? Un quotidien fait de labeur que ces hommes et ces femmes attachés à leurs traditions endurent sans jamais se départir de leurs sourires radieux.",
+      "category": "SocialScience"
     }
   ]
 }
