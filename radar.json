@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T12:31:32.807043+00:00",
+  "generated_at": "2026-12-23T16:02:36.121680+00:00",
   "window_start": "2026-12-23",
   "window_end": "2026-12-30",
   "source": "Pickx via iptv-org/epg",
@@ -43,8 +43,8 @@
       "category": "Cartoon"
     },
     {
-      "start": "2026-12-26T09:15:00+00:00",
-      "stop": "2026-12-26T09:26:00+00:00",
+      "start": "2026-12-26T09:19:00+00:00",
+      "stop": "2026-12-26T09:21:00+00:00",
       "channel": "France 4",
       "title": "Bluey",
       "subtitle": "L'oiseau-bâton",
