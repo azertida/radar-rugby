@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T15:45:07.061100+00:00",
-  "window_start": "2026-12-27",
+  "generated_at": "2026-12-28T14:40:10.110664+00:00",
+  "window_start": "2026-12-29",
   "window_end": "2027-01-03",
   "source": "Pickx via iptv-org/epg",
   "keywords_size": 23,
@@ -29,19 +29,8 @@
     "wallabies",
     "pumas"
   ],
-  "count": 5,
+  "count": 4,
   "programmes": [
-    {
-      "start": "2026-12-27T19:05:00+00:00",
-      "stop": "2026-12-27T20:10:00+00:00",
-      "channel": "France 3",
-      "title": "Stade 2",
-      "subtitle": "",
-      "competition": "Rugby",
-      "matched_keyword": "rugby",
-      "description": "Au menu : du football, du rugby, du tennis, du cyclisme, des sports mécaniques bien sûr mais pas seulement. Le magazine sportif s'intéresse à tous les sports et à tout ce qui concerne le sport.",
-      "category": "Magazine"
-    },
     {
       "start": "2026-12-29T09:28:00+00:00",
       "stop": "2026-12-29T09:39:00+00:00",
