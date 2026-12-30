@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29T16:49:32.846095+00:00",
-  "window_start": "2026-12-29",
-  "window_end": "2027-01-03",
+  "generated_at": "2026-12-30T12:59:48.100896+00:00",
+  "window_start": "2026-12-30",
+  "window_end": "2027-01-06",
   "source": "Pickx via iptv-org/epg",
   "keywords_size": 23,
   "keywords": [
@@ -29,30 +29,8 @@
     "wallabies",
     "pumas"
   ],
-  "count": 4,
+  "count": 3,
   "programmes": [
-    {
-      "start": "2026-12-29T09:32:00+00:00",
-      "stop": "2026-12-29T09:38:00+00:00",
-      "channel": "France 4",
-      "title": "Bluey",
-      "subtitle": "L'oiseau-bâton",
-      "competition": "Rugby",
-      "matched_keyword": "rugby",
-      "description": "Lucky, Chucky et leur père sont venus chez les Bouviers pour regarder la finale de rugby.",
-      "category": "Cartoon"
-    },
-    {
-      "start": "2026-12-29T14:40:00+00:00",
-      "stop": "2026-12-29T16:25:00+00:00",
-      "channel": "France 5",
-      "title": "Rendez-vous en terre inconnue",
-      "subtitle": "Frédéric Michalak chez les Lolo noirs",
-      "competition": "Coupe du monde",
-      "matched_keyword": "rugby",
-      "description": "\"C'est plus dur d'être Lolo noir que de faire une coupe du monde de rugby\". Pour Frédéric Michalak, ce séjour dans cette petite communauté vivant dans les montagnes de Cao Bang, au nord-est du Vietnam, est loin d'être une promenade de santé. Durant deux semaines, le célèbre rugbyman et l'animateur partagent la vie de Phuong, Tuyen et leurs familles. Au programme : coupe de bambous, travail dans les rizières, sortie au marché? Un quotidien fait de labeur que ces hommes et ces femmes attachés à leurs traditions endurent sans jamais se départir de leurs sourires radieux.",
-      "category": "SocialScience"
-    },
     {
       "start": "2026-12-30T08:33:00+00:00",
       "stop": "2026-12-30T08:40:00+00:00",
@@ -74,6 +52,17 @@
       "matched_keyword": "rugby",
       "description": "Au menu : du football, du rugby, du tennis, du cyclisme, des sports mécaniques bien sûr mais pas seulement. Le magazine sportif s'intéresse à tous les sports et à tout ce qui concerne le sport.",
       "category": "Magazine"
+    },
+    {
+      "start": "2027-01-06T15:30:00+00:00",
+      "stop": "2027-01-06T16:25:00+00:00",
+      "channel": "France 3",
+      "title": "Candice Renoir",
+      "subtitle": "La vérité sort de la bouche des enfants",
+      "competition": "Rugby",
+      "matched_keyword": "rugby",
+      "description": "Candice enquête sur l'agression d'un entraîneur de rugby, qui aurait pu être la victime d'une vengeance. Le coach cachait toutefois quelques secrets.",
+      "category": "Crime"
     }
   ]
 }
