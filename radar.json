@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T16:39:14.394755+00:00",
-  "window_start": "2026-12-30",
+  "generated_at": "2026-12-31T13:19:12.669790+00:00",
+  "window_start": "2027-01-03",
   "window_end": "2027-01-06",
   "source": "Pickx via iptv-org/epg",
   "keywords_size": 23,
@@ -29,19 +29,8 @@
     "wallabies",
     "pumas"
   ],
-  "count": 3,
+  "count": 2,
   "programmes": [
-    {
-      "start": "2026-12-30T08:33:00+00:00",
-      "stop": "2026-12-30T08:40:00+00:00",
-      "channel": "France 3",
-      "title": "Les Dalton",
-      "subtitle": "Les Dalton en mêlée",
-      "competition": "Rugby",
-      "matched_keyword": "rugby",
-      "description": "Un détenu écossais introduit le rugby au pénitencier.",
-      "category": "Cartoon"
-    },
     {
       "start": "2027-01-03T19:05:00+00:00",
       "stop": "2027-01-03T20:10:00+00:00",
