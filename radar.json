@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T16:57:36.346519+00:00",
+  "generated_at": "2027-01-02T12:28:44.628268+00:00",
   "window_start": "2027-01-03",
-  "window_end": "2027-01-06",
+  "window_end": "2027-01-09",
   "source": "Pickx via iptv-org/epg",
   "keywords_size": 23,
   "keywords": [
@@ -29,7 +29,7 @@
     "wallabies",
     "pumas"
   ],
-  "count": 2,
+  "count": 4,
   "programmes": [
     {
       "start": "2027-01-03T19:05:00+00:00",
@@ -52,6 +52,28 @@
       "matched_keyword": "rugby",
       "description": "Candice enquête sur l'agression d'un entraîneur de rugby, qui aurait pu être la victime d'une vengeance. Le coach cachait toutefois quelques secrets.",
       "category": "Crime"
+    },
+    {
+      "start": "2027-01-09T15:05:00+00:00",
+      "stop": "2027-01-09T17:05:00+00:00",
+      "channel": "France 2",
+      "title": "Rugby à XV : Champions Cup",
+      "subtitle": "3e journée. Groupe 2 : Exeter Chiefs / La Rochelle",
+      "competition": "Champions Cup",
+      "matched_keyword": "rugby",
+      "description": "Les Exeter Chiefs reçoivent le Stade Rochelais au Sandy Park, pour le compte de la 3e journée de la Champions Cup. Deuxième de la poule 2 avec 9 points (deux victoires en deux matches), La Rochelle aborde ce déplacement en Angleterre après avoir battu les Lions (31-14), puis les Saracens à Londres (26-29). De leur côté, cinquièmes de la poule avec 1 point, les Chiefs restent sur deux défaites dans cette campagne européenne, face au Stade Toulousain (43-40) et au Connacht (19-28). Une troisième victoire consécutive validerait quasi mathématiquement le billet des Rochelais pour les phases finales, effaçant l'élimination en poules de la saison précédente. Elle leur permettrait également de rester au contact du Stade Toulousain dans la course aux deux premières places, synonymes de 8e de finale à domicile.",
+      "category": "Rugby"
+    },
+    {
+      "start": "2027-01-09T19:15:00+00:00",
+      "stop": "2027-01-09T19:20:00+00:00",
+      "channel": "France 3",
+      "title": "Rencontres à XV",
+      "subtitle": "",
+      "competition": "Rugby",
+      "matched_keyword": "rugby",
+      "description": "Rencontres à XV vous propose chaque samedi un reportage long format autour du rugby amateur ancré dans tous les territoires, suivi d'un portrait de joueurs actuels ou d'anciens joueurs.",
+      "category": "Rugby"
     }
   ]
 }
